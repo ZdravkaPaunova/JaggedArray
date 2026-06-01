@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\bin\Debug\Назъбени масиви.exe.config
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\bin\Debug\Назъбени масиви.exe
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\bin\Debug\Назъбени масиви.pdb
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\obj\Debug\Назъбени масиви.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\obj\Debug\Назъбени масиви.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\obj\Debug\Назъбени масиви.exe
+C:\Users\Admin\source\repos\Назъбени масиви\Назъбени масиви\obj\Debug\Назъбени масиви.pdb

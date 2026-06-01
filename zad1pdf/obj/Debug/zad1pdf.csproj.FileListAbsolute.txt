@@ -1,0 +1,7 @@
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\bin\Debug\zad1pdf.exe.config
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\bin\Debug\zad1pdf.exe
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\bin\Debug\zad1pdf.pdb
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\obj\Debug\zad1pdf.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\obj\Debug\zad1pdf.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\obj\Debug\zad1pdf.exe
+C:\Users\Admin\source\repos\Назъбени масиви\zad1pdf\obj\Debug\zad1pdf.pdb
